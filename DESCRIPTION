@@ -1,11 +1,30 @@
 Package: epiaf
-Title: table function for public health
-Version: 0.0.1.1
-Authors@R: 
+Title: Epidemiological Analysis Functions for Public Health
+Version: 0.0.2.0
+Authors@R:
     person("jinha", "yoon", , "jinhaslab@gmail.com", role = c("aut", "cre"),
            comment = c(ORCID = "https://orcid.org/0000-0003-4198-2955"))
-Description: 
-License: `use_mit_license()`
+Description: Provides functions for epidemiological data analysis, particularly
+    for creating publication-ready tables (Table 1, odds ratio tables) and
+    analyzing survey data with proper weighting. Includes Korean Working
+    Conditions Survey (KWCS) 7th wave data.
+License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.2.3
+Depends: R (>= 3.5.0)
+Imports:
+    dplyr,
+    tidyr,
+    purrr,
+    stringr,
+    broom,
+    htmlTable,
+    survey,
+    openxlsx,
+    jsonlite,
+    labelled
+Suggests:
+    ggplot2,
+    knitr,
+    rmarkdown
