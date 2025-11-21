@@ -4,7 +4,7 @@
 \alias{oddsTabf}
 \title{Two or more logistic regression model summary table with html}
 \usage{
-oddsTabf(...)
+oddsTabf(..., model_names = NULL)
 }
 \arguments{
 \item{...}{}

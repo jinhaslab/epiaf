@@ -4,7 +4,7 @@
 \alias{oddsf}
 \title{Two or more logistic regression model summary table}
 \usage{
-oddsf(...)
+oddsf(..., model_names = NULL)
 }
 \arguments{
 \item{...}{}

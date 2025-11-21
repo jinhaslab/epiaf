@@ -1,21 +1,21 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# tabf
+# epiaf
 
 <!-- badges: start -->
 <!-- badges: end -->
 
-The goal of tabf is to …
+The goal of epiaf is to …
 
 ## Installation
 
-You can install the development version of tabf from
+You can install the development version of epiaf from
 [GitHub](https://github.com/) with:
 
 ``` r
 # install.packages("devtools")
-devtools::install_github("jinhaslab/tabf")
+devtools::install_github("jinhaslab/epiaf")
 ```
 
 You can use tabf, tabf2, modsmryf, oddf, oddsf, oddsTabf, oddf0
